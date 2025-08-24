@@ -153,7 +153,7 @@ export default function TerminalPortfolio() {
 
           <Card className="bg-card border-border p-4 hover:border-primary transition-colors">
             <Button variant="ghost" className="w-full justify-start" asChild>
-              <a href="linkedin.com/in/mishti-garg-41aa2931b" target="_blank" rel="noopener noreferrer">
+              <a href="https://linkedin.com/in/mishti-garg-41aa2931b" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="w-5 h-5 mr-3" />
                 <span className="terminal-prompt">linkedin.com/in/mishti-garg-41aa2931b</span>
               </a>
