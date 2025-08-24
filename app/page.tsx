@@ -30,28 +30,28 @@ export default function TerminalPortfolio() {
       name: "Cirql",
       description: "Cirql is a real-time communication platform built to make online interactions more engaging and collaborative. It combines social networking with shared experiences, enabling users to connect and communicate effortlessly.",
       tech: ["Next.js", "Socket.io", "MERN", "tailwindcss","shadcnUI","Docker"],
-      link: "https://github.com/username/taskapp",
-      demo: "https://taskapp-demo.com",
+      link: "https://github.com/MishtiGarg250/Cirql-realtime",
+      demo: "https://cirql-realtime.vercel.app/",
     },
     {
       name: "CodePerfect",
       description: "CodePerfect is an interactive platform for practicing DSA (Data Structures & Algorithms) with intelligent tools to make learning efficient and engaging.",
       tech: ["MERN", "ShadcnUI", "Tailwindcss", "Gemini"],
-      link: "https://github.com/username/weather",
-      demo: "https://weather-demo.com",
+      link: "https://github.com/MishtiGarg250/CodePerfect",
+      demo: "https://code-perfect.vercel.app/",
     },
     {
       name: "Book Store Ecommerce",
       description: "A full-stack Book Store application designed to deliver a real e-commerce experience, from browsing to checkout. It provides both user-friendly features for customers and powerful tools for administrators.",
       tech: ["Reactjs", "MongoDb", "Express", "Nodejs","Stripe"],
-      link: "https://github.com/username/weather",
-      demo: "https://weather-demo.com",
+      link: "https://github.com/MishtiGarg250/BookStore-ecommerce",
+      
     },
   ]
 
   return (
     <div className="min-h-screen bg-background text-foreground p-4 md:p-8">
-      {/* Header */}
+      
       <header className="mb-8">
         <div className="mb-4">
           <h1 className="text-2xl md:text-4xl font-bold text-primary mb-2">
@@ -62,7 +62,7 @@ export default function TerminalPortfolio() {
           </p>
         </div>
 
-        {/* Navigation */}
+        
         <nav className="flex flex-wrap gap-4 text-sm">
           <span className="terminal-prompt">about</span>
           <span className="terminal-prompt">skills</span>
@@ -71,7 +71,7 @@ export default function TerminalPortfolio() {
         </nav>
       </header>
 
-      {/* About Section */}
+
       <section className="mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-primary mb-4 terminal-prompt">cat about.txt</h2>
         <Card className="bg-card border-border p-6">
@@ -82,7 +82,7 @@ export default function TerminalPortfolio() {
         </Card>
       </section>
 
-      {/* Tech Stack */}
+      
       <section className="mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-primary mb-4 terminal-prompt">ls -la skills/</h2>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -100,7 +100,7 @@ export default function TerminalPortfolio() {
         </div>
       </section>
 
-      {/* Projects */}
+      
       <section className="mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-primary mb-4 terminal-prompt">
           find ./projects -type f -name "*.md"
@@ -138,7 +138,7 @@ export default function TerminalPortfolio() {
         </div>
       </section>
 
-      {/* Social Links */}
+      
       <section className="mb-12">
         <h2 className="text-xl md:text-2xl font-bold text-primary mb-4 terminal-prompt">cat social_links.json</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -175,7 +175,7 @@ export default function TerminalPortfolio() {
       <footer className="text-center text-muted-foreground">
         <p className="terminal-prompt">Thanks for visiting! Feel free to reach out.</p>
         <p className="text-sm mt-2">
-          user@portfolio:~$ <span className="terminal-cursor"></span>
+          user@portfolio:~$ <span className="terminal-cursor">gargmishti9@gmail.com</span>
         </p>
       </footer>
     </div>
